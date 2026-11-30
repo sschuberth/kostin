@@ -1,5 +1,5 @@
 [versions]
-detektPlugin = "2.0.0-alpha.6"
+detektPlugin = "2.0.0-alpha.7"
 kotlinPlugin = "2.4.21"
 openApiGeneratorPlugin = "7.28.0"
 sortDependenciesPlugin = "0.21.0"
